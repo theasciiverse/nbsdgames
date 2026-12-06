@@ -3,7 +3,8 @@
 This is the Asciiverse packaging of New BSD Games by abakh and contributors
 (CC0, public domain), from [abakh/nbsdgames](https://github.com/abakh/nbsdgames),
 the `upstream` remote. The `asciiverse` branch starts from upstream's tag
-v6.0.3 (2026-10-05), its newest commit at the time.
+v6.0.3 (2026-10-05) and is built from upstream's `master` at `600fc8b`
+(2026-11-22), merged on 2026-12-06.
 
 In the Asciiverse catalog each game is its own title, credited as part of
 New BSD Games. The `nbsdgames` menu is not built: av is the menu.
