@@ -1,3 +1,7 @@
+<p align="center"><a href="https://asciiverse.sh"><img src="https://asciiverse.sh/img/logo.png" alt="Asciiverse: where text comes alive" width="396"></a></p>
+
+> Part of [Asciiverse](https://asciiverse.sh), a free collection of over 400 terminal games and programs, old and new, installed and launched by one small client, [av](https://asciiverse.sh/get-av.html). To play one: `av install checkers` (also `darrt`, `fifteen`, `fisher`, `jewels`, `memoblocks` and 15 more)
+
 # New BSD Games
   *You want to game on your router because you paid for the whole CPU? <br/>
   You have a computing machine from 1980's  and you wonder how you can use it? <br/>
