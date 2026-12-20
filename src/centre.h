@@ -60,8 +60,10 @@ static bool nb_measure(int* top,int* left,int* bottom,int* right){
 	if(w>nb_max_cols)w=nb_max_cols;
 	*top=h;*left=w;*bottom=-1;*right=-1;
 	for(int y=0;y<h;++y){
-		int n=mvwinchnstr(nb_pad,y,0,nb_row,w);
-		for(int x=0;x<n;++x){
+		//ncurses returns how many cells it read, PDCurses only OK; both end
+		//the row with a 0
+		if(mvwinchnstr(nb_pad,y,0,nb_row,w)==ERR)continue;
+		for(int x=0;x<w && nb_row[x];++x){
 			if(nb_row[x]!=(chtype)' '){
 				if(y<*top)*top=y;
 				if(y>*bottom)*bottom=y;
