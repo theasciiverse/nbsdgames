@@ -49,8 +49,10 @@ New BSD Games. The `nbsdgames` menu is not built: av is the menu.
 - `asciiverse/package.sh`: one archive per game and target in `dist/`, the
   binary at the top beside its man page, LICENSE and README.md.
 - `.github/workflows/release.yml`: static Linux builds in Alpine (x86_64,
-  aarch64), macOS (x86_64, arm64) and Windows x86_64 cross-built with MinGW
-  against PDCurses 3.9, plus SHA256SUMS, on a tag.
+  aarch64), macOS (x86_64, arm64, both on the Intel runner) and Windows
+  cross-built against PDCurses 3.9 (x86_64 with MinGW-w64; ARM64, since
+  v6.0.3+20261122-av.3, with llvm-mingw 20261202, pinned by checksum),
+  plus SHA256SUMS, on a tag.
 - `asciiverse/record/`: the drivers that play each game for its catalog
   preview, reading the screen through pyte (`rec.py` is shared; its
   `origin`, `grid` and `cells` find the centred game on the screen), and
